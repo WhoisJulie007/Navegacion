@@ -13,8 +13,8 @@ struct ContentView: View {
             Text("Aqui puedes ver cuyos")
             Spacer()
             NavigationStack {
-                NavigationLink(destination: CuyosView()){
-                    HomeView()
+                NavigationLink(destination: ItemDetailsView()){
+                    ItemRowView()
                     
                 }
                 Spacer()
