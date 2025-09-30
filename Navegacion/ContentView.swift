@@ -9,10 +9,18 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        NavigationStack {
-            NavigationLink(destination: Text("Esta es otra pantalla")){
-                Text("Probando")
+        VStack{
+            Text("Aqui puedes ver cuyos")
+            Spacer()
+            NavigationStack {
+                NavigationLink(destination: CuyosView()){
+                    HomeView()
+                    
+                }
+                Spacer()
+                Text("Desarrollado por Julia")
             }
+            
         }
     }
 }
