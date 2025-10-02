@@ -13,7 +13,7 @@ struct ContentView: View {
             Text("Aqui puedes ver cuyos")
             Spacer()
             NavigationStack {
-                NavigationLink(destination: ItemDetailsView()){
+                NavigationLink(destination: ItemDetailsView(name: "MacBook Pro Usado", price: 3689)){
                     ItemRowView()
                     
                 }
