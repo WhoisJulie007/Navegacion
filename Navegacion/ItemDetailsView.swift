@@ -10,7 +10,7 @@ import SwiftUI
 struct ItemDetailsView: View {
     
    
- //@Environment(\.dismiss) var dismiss
+ @Environment(\.dismiss) var dismiss
   /*  var name: String
     var price: Float
     var priceText:  String  {
@@ -74,18 +74,19 @@ Con su espectacular pantalla Retina, cámara FaceTime HD y micrófonos con calid
             }.padding()
             
         }
-        /*.navigationTitle("Detalles")
-        .navigationBarTitleDisplayMode(.large)
-        .navigationBarBackButtonHidden(true)
+        .navigationTitle("Detalles")
+                .navigationBarTitleDisplayMode(.inline)
+                .navigationBarBackButtonHidden(true)
         .toolbar {
-                   ToolbarItem(placement: .navigationBarLeading) {
-                       Button { dismiss() } label: {
-                           Image(systemName:"arrow.backward.circle.fill")
-                               .foregroundColor(.yellow)
-                       }
-                   }
-               }
-*/
+               ToolbarItem(placement: .navigationBarLeading) {
+                   Button {
+                       dismiss()
+                   } label: {
+             Image(systemName:"arrow.backward.circle.fill").foregroundColor(.yellow)
+           }
+            }
+        }
+
  
     }
 }
